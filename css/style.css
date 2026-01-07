@@ -37,34 +37,74 @@
     background-color: #C75F0E;
 }
 
+.fresh-tomato-soup a {
+    color: aqua;
+}
+
+.fresh-tomato-soup ul li {
+    margin: 20px 0;
+}
+
 .hcsff {
     background-color: #D8BF6C;
+}
+
+.hcsff a {
+    color: rgb(247, 2, 214);
 }
 
 .ham {
     background-color: #EDA85B;
 }
 
+.ham a {
+    color: rgb(6, 252, 6);
+}
+
 .pepperoni {
     background-color: #F1A600;
+}
+
+.pepperoni a {
+    color: rgb(255, 1, 1);
 }
 
 .sfc {
     background-color: #CE7626;
 }
 
+.sfc a {
+    color: antiquewhite;
+}
+
 .mfs {
     background-color: #A23B42;
+}
+
+.mfs a {
+    color: rgb(224, 239, 11);
 }
 
 .tc {
     background-color: #AE2803;
 }
 
+.tc a {
+    color: rgb(232, 236, 232);
+}
+
 .pcwcm {
     background-color: #E86704;
 }
 
+.pcwcm a {
+    color: rgb(0, 255, 238);
+}
+
 .gpwbs {
     background-color: #C3AC79;
+}
+
+.gpwbs a {
+    color: rgb(204, 254, 3);
 }
